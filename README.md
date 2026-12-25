@@ -23,7 +23,7 @@ on the "Installed" tab, and hit the "uninstall" button in the top right. It's ju
 ### Option 2: manual download and installation
 
 Alternatively, you can manually download the extension jar: 
-[ext-mp-stats-tracker-4.0.0.jar](http://www.corbett.ca/apps/MusicPlayer/extensions/4.0/ext-mp-stats-tracker-4.0.0.jar)
+[ext-mp-stats-tracker-5.0.0.jar](http://www.corbett.ca/apps/MusicPlayer/extensions/5.0/ext-mp-stats-tracker-4.0.0.jar)
 
 Then save it in your ~/.MusicPlayer/extensions directory and restart the application.
 
@@ -37,7 +37,7 @@ cd ext-mp-stats-tracker
 mvn package # NOTE! You must have MusicPlayer-4.0 in your local maven repository for this to work!
 
 # Copy the result to the extensions directory:
-cp target/ext-mp-stats-tracker-4.0.0.jar ~/.MusicPlayer/extensions
+cp target/ext-mp-stats-tracker-5.0.0.jar ~/.MusicPlayer/extensions
 ```
 ## Okay, it's installed, how do I use it?
 
